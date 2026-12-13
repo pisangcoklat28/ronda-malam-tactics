@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RONDA MALAM — Jaga Kampung, Tiga Pos</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0b1424; }
+  #game {
+    position: fixed; inset: 0; margin: auto; display: block; touch-action: none;
+    width: min(100vw, calc(100vh * 1.6)); height: min(100vh, calc(100vw / 1.6));
+  }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800" aria-label="RONDA MALAM: permainan taktik bergiliran. Empat warga ronda menjaga rumah kampung dari maling di tiga pos. Klik warga, gerakkan ke petak teal, serang musuh berlingkar merah, akhiri ronde dengan Space."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
